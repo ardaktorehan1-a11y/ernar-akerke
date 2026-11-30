@@ -104,7 +104,13 @@
     } else {
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
-          if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+          if (!e.isIntersecting) return;
+          var el = e.target;
+          io.unobserve(el);
+          var img = el.querySelector("img");
+          // reveal only once the photo is decoded, so it never pops in half-loaded
+          var go = function () { el.classList.add("in"); };
+          if (img && img.decode) { img.decode().then(go, go); } else { go(); }
         });
       }, { threshold: 0.15, rootMargin: "0px 0px -6% 0px" });
       for (var n = 0; n < targets.length; n++) io.observe(targets[n]);

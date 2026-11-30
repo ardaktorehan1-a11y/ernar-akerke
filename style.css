@@ -313,3 +313,36 @@ a{color:inherit}
 .ans-yes:hover,.ans-yes:focus-visible{background:#7a6236;outline:none}
 .ans-no:hover,.ans-no:focus-visible{background:rgba(143,115,64,.14);outline:none}
 .rsvp-hint{margin-top:22px;font-style:italic;font-size:clamp(16px,4.2vw,18px);line-height:1.45;color:var(--ink-soft)}
+
+/* ================= PHOTO REVEALS (premium) ================= */
+/* hero: the photo "opens" like a lens, develops from dark and soft to sharp */
+.hero-photo{clip-path:inset(9% 8% 9% 8%)}
+.hero-photo img{filter:brightness(.45) blur(12px)}
+.hero-shade{opacity:0}
+.site.ready .hero-photo{animation:heroOpen 2.8s cubic-bezier(.7,0,.2,1) .2s forwards}
+.site.ready .hero-photo img{animation:slowzoom 18s cubic-bezier(.2,.6,.2,1) forwards,develop 3s ease-out .2s forwards}
+.site.ready .hero-shade{animation:fadein 2s ease 1s forwards}
+@keyframes heroOpen{to{clip-path:inset(0 0 0 0)}}
+@keyframes develop{to{filter:brightness(1) blur(0)}}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.14;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .5  0 0 0 0 .5  0 0 0 .9 0'/></filter><rect width='100%' height='100%' filter='url(%23g)'/></svg>")}
+
+/* gallery, rings, final: curtain wipe, soft focus pull, passe-partout line, one light sweep */
+.rv-img .zoom{filter:blur(8px) brightness(.85);transition:transform 3s cubic-bezier(.2,.6,.2,1),filter 2.4s ease-out}
+.rv-img.in .zoom{filter:blur(0) brightness(1)}
+.rv-img .mask::before{content:"";position:absolute;inset:12px;border:1px solid rgba(255,255,255,.65);z-index:3;opacity:0;transform:scale(1.05);pointer-events:none;transition:opacity 1.4s ease 1.7s,transform 1.9s var(--ease) 1.7s}
+.rv-img.in .mask::before{opacity:1;transform:none}
+.ring-frame .mask::before{inset:8px}
+.rv-img .mask::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;transform:translateX(-135%);
+  background:linear-gradient(105deg,rgba(255,255,255,0) 36%,rgba(255,255,255,.3) 50%,rgba(255,255,255,0) 64%)}
+.rv-img.in .mask::after{transform:translateX(135%);transition:transform 2.1s cubic-bezier(.4,0,.2,1) 1.2s}
+.final-photo{opacity:0;transition:opacity 1.8s ease}
+.final-photo.in{opacity:1}
+.final-photo .zoom{filter:blur(8px) brightness(.85)}
+.final-photo.in .zoom{filter:blur(0) brightness(1)}
+@media (prefers-reduced-motion:reduce){
+  .hero-photo{clip-path:none}.hero-photo img{filter:none}.hero-shade{opacity:1}
+  .rv-img .zoom,.final-photo .zoom{filter:none}
+  .rv-img .mask::after{display:none}
+  .final-photo{opacity:1}
+}
