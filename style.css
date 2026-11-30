@@ -353,3 +353,4 @@ a{color:inherit}
 .invite-hosts-names{margin-top:12px;font-style:italic;font-weight:400;font-size:clamp(26px,7.2vw,38px);line-height:1.2;color:var(--ink)}
 .invite-hosts-names i,.hosts-names i{font-family:var(--script);font-style:normal;font-weight:400;color:var(--gold-deep);padding:0 .1em;font-size:1.05em}
 .hosts-names i{color:var(--gold-hi)}
+.invite-hosts-line{margin-top:14px;font-style:italic;font-size:clamp(17px,4.6vw,21px);line-height:1.5;color:var(--soft,#6a5d50)}
