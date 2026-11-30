@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="kk" class="is-locked">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f1e9da">
+  <title>Ернар &amp; Ақерке — Той шақыру</title>
+  <meta name="description" content="Ернар &amp; Ақерке. Үйлену тойы, 19 желтоқсан 2026. Hanshaiym Hall, Бесағаш.">
+  <meta property="og:title" content="Ернар &amp; Ақерке — Той шақыру">
+  <meta property="og:description" content="Біздің қуанышымызға ортақ болуға шақырамыз. 19 желтоқсан 2026.">
+  <meta property="og:image" content="assets/img/p2.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23b99a5b'/%3E%3Ctext x='32' y='41' font-size='26' text-anchor='middle' fill='%23f4ede1' font-family='serif' font-style='italic'%3EE%26A%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ ENVELOPE ============ -->
+<section id="intro" aria-label="Шақыру конверті">
+  <div class="paper-grain"></div>
+  <div class="intro-glow"></div>
+
+  <div id="camera" class="camera">
+    <button id="envelope" class="envelope" type="button" aria-label="Шақыруды ашу. Open invitation">
+      <span class="env-shadow"></span>
+      <span class="env-back"></span>
+
+      <span class="card" id="card">
+        <span class="card-frame">
+          <span class="card-kicker">Шақыру</span>
+          <span class="card-names"><span>Ernar</span><i>&amp;</i><span>Akerke</span></span>
+          <span class="card-rule"></span>
+          <span class="card-date">19 · 12 · 2026</span>
+          <span class="card-place">Бесағаш</span>
+        </span>
+      </span>
+
+      <span class="env-front">
+        <span class="pocket pocket-l"></span>
+        <span class="pocket pocket-r"></span>
+        <span class="pocket pocket-b"></span>
+        <span class="env-type">
+          <span class="env-names">ERNAR <i>&amp;</i> AKERKE</span>
+          <span class="env-date">19.12.2026</span>
+        </span>
+      </span>
+
+      <span class="flap" id="flap">
+        <span class="flap-out"></span>
+        <span class="flap-in"></span>
+      </span>
+
+      <span class="seal" id="seal"><span class="seal-ring"></span><span class="seal-txt">E<i>&amp;</i>A</span></span>
+    </button>
+  </div>
+
+  <p class="open-hint" id="hint">
+    <span class="hint-kk">Шақыруды ашу</span>
+    <span class="hint-en">Open invitation</span>
+  </p>
+</section>
+
+<div id="veil" class="veil" aria-hidden="true"></div>
+
+<!-- ============ SITE ============ -->
+<main id="site" class="site" inert>
+
+  <!-- HERO -->
+  <header class="hero" id="hero">
+    <div class="hero-photo"><img src="assets/img/p2.jpg" alt="Ернар және Ақерке" decoding="async"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <p class="eyebrow r" style="--d:.2s">Үйлену той · The Wedding</p>
+      <h1 class="names">
+        <span class="n1 r" style="--d:.5s">ERNAR</span>
+        <span class="amp r" style="--d:.9s">&amp;</span>
+        <span class="n2 r" style="--d:1.2s">AKERKE</span>
+      </h1>
+      <p class="hero-date r" style="--d:1.7s">19 DECEMBER 2026</p>
+      <p class="hero-tag r" style="--d:2.1s">Біздің қуанышымызға ортақ болуға шақырамыз</p>
+    </div>
+    <div class="scroll-cue r" style="--d:2.8s" aria-hidden="true"><span></span></div>
+  </header>
+
+  <!-- INVITATION -->
+  <section class="invite sheet" id="invite">
+    <div class="paper-grain"></div>
+    <div class="wrap">
+      <p class="label rv">Шақыру</p>
+      <h2 class="invite-h rv">Құрметті қонақ!</h2>
+      <p class="invite-p rv">Сізді өміріміздің ең маңызды,<br>ең бақытты күндерінің бірі —</p>
+      <p class="invite-p big rv">үйлену тойымыздың<br>қуанышына ортақ болуға<br>шын жүректен шақырамыз.</p>
+      <div class="rule rv"></div>
+      <p class="invite-sign rv"><span>Ернар</span> <i>&amp;</i> <span>Ақерке</span></p>
+      <p class="invite-date rv">19 желтоқсан 2026 жыл</p>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="count sheet alt" id="countdown">
+    <div class="paper-grain"></div>
+    <div class="wrap">
+      <p class="label rv">Тойға дейін</p>
+      <div class="cd rv" role="timer" aria-live="off" aria-label="Тойға дейінгі уақыт">
+        <div class="cd-cell"><b id="cd-d">000</b><span>Күн<em>DAYS</em></span></div>
+        <i class="cd-sep">:</i>
+        <div class="cd-cell"><b id="cd-h">00</b><span>Сағат<em>HOURS</em></span></div>
+        <i class="cd-sep">:</i>
+        <div class="cd-cell"><b id="cd-m">00</b><span>Минут<em>MINUTES</em></span></div>
+        <i class="cd-sep">:</i>
+        <div class="cd-cell"><b id="cd-s">00</b><span>Секунд<em>SECONDS</em></span></div>
+      </div>
+      <p class="cd-note rv" id="cd-note">19 желтоқсан 2026 · 19:00 · Алматы уақыты (UTC+5)</p>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gal" id="gallery" aria-label="Фотогалерея">
+    <div class="g-pair">
+      <figure class="g g-a rv-img">
+        <p class="side" aria-hidden="true">ERNAR &amp; AKERKE</p>
+        <div class="mask"><div class="par"><div class="zoom"><img src="assets/img/p3.jpg" alt="Ернар мен Ақерке той залында" loading="lazy" decoding="async"></div></div></div>
+        <figcaption>I</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- RINGS -->
+  <section class="rings sheet" id="rings" aria-label="Жүзіктер">
+    <div class="paper-grain"></div>
+    <div class="rings-stage rv-stage">
+      <svg class="rings-art" viewBox="0 0 380 520" aria-hidden="true" focusable="false">
+        <circle class="r-halo" cx="190" cy="262" r="158" pathLength="1"/>
+        <circle class="r-a" cx="292" cy="432" r="40" pathLength="1"/>
+        <circle class="r-b" cx="330" cy="432" r="40" pathLength="1"/>
+      </svg>
+      <p class="edge edge-l" aria-hidden="true"><span>ERNAR</span></p>
+      <p class="edge edge-r" aria-hidden="true"><span>AKERKE</span></p>
+      <p class="edge-top" aria-hidden="true">19 · 12 · 2026</p>
+      <figure class="ring-frame rv-img">
+        <div class="mask"><div class="par"><div class="zoom"><img src="assets/img/rings.jpg" alt="Қол ұстасқан жұбайлар, алақандарында екі алтын жүзік" loading="lazy" decoding="async"></div></div></div>
+        <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i>
+      </figure>
+      <p class="edge-bot" aria-hidden="true">Үйлену той · Бесағаш</p>
+      <i class="dust d1"></i><i class="dust d2"></i><i class="dust d3"></i><i class="dust d4"></i><i class="dust d5"></i>
+    </div>
+  </section>
+
+  <!-- VENUE -->
+  <section class="venue sheet" id="venue">
+    <div class="paper-grain"></div>
+    <div class="wrap">
+      <p class="label rv">THE WEDDING</p>
+      <h2 class="venue-h rv">Біздің тойымыз</h2>
+      <p class="venue-date rv">19 желтоқсан 2026 жыл<br><span>Шақыру уақыты · 19:00</span></p>
+      <div class="rule rv"></div>
+
+      <div class="mapcard rv-stage" role="img" aria-label="Hanshaiym Hall, Бесағаш ауылы, Райымбек батыр көшесі, 145А. Схема.">
+        <svg viewBox="0 0 400 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+          <rect width="400" height="360" fill="#efe5d1"/>
+          <g class="m-blocks" fill="#e6dac2">
+            <rect x="14" y="70" width="70" height="44" rx="3"/><rect x="98" y="62" width="60" height="58" rx="3"/>
+            <rect x="170" y="82" width="52" height="40" rx="3"/><rect x="262" y="40" width="80" height="50" rx="3"/>
+            <rect x="350" y="96" width="40" height="52" rx="3"/><rect x="20" y="262" width="76" height="62" rx="3"/>
+            <rect x="112" y="276" width="60" height="50" rx="3"/><rect x="190" y="262" width="64" height="70" rx="3"/>
+            <rect x="272" y="258" width="58" height="60" rx="3"/><rect x="338" y="250" width="52" height="72" rx="3"/>
+            <rect x="24" y="132" width="52" height="60" rx="3"/><rect x="288" y="130" width="52" height="40" rx="3"/>
+          </g>
+          <g class="m-roads" fill="none" stroke="#fbf6ea" stroke-linecap="round">
+            <path d="M-10 130 L410 112" stroke-width="9"/><path d="M-10 322 L410 300" stroke-width="9"/>
+            <path d="M88 -10 L98 370" stroke-width="8"/><path d="M164 -10 L176 370" stroke-width="7"/>
+            <path d="M246 -10 L256 370" stroke-width="9"/><path d="M340 -10 L348 370" stroke-width="7"/>
+            <path d="M-10 250 C 110 230, 250 215, 410 160" stroke-width="22"/>
+          </g>
+          <path class="m-main-line" d="M-10 250 C 110 230, 250 215, 410 160" fill="none" stroke="#c9b27c" stroke-width="1" stroke-dasharray="6 7"/>
+          <path id="mp-main" d="M-10 262 C 110 242, 250 227, 410 172" fill="none" stroke="none"/>
+          <text class="m-street" font-size="10.5" letter-spacing="3.2" fill="#8f7340"><textPath href="#mp-main" startOffset="4%">РАЙЫМБЕК БАТЫР</textPath></text>
+          <path d="M30 345 C 80 300, 140 285, 170 245 S 215 225, 228 212" fill="none" stroke="#b99a5b" stroke-width="2" stroke-dasharray="1 7" stroke-linecap="round" opacity=".7"/>
+          <path class="m-route" d="M30 345 C 80 300, 140 285, 170 245 S 215 225, 228 212" fill="none" stroke="#8f7340" stroke-width="2.4" stroke-linecap="round" pathLength="1"/>
+          <circle class="m-pulse p1" cx="228" cy="212" r="8"/><circle class="m-pulse p2" cx="228" cy="212" r="8"/>
+          <g class="m-pin"><path d="M228 212 C 214 190 206 178 206 166 a22 22 0 1 1 44 0 C 250 178 242 190 228 212Z" fill="#8f7340"/><circle cx="228" cy="166" r="8" fill="#f4ede1"/></g>
+          <g class="m-compass" transform="translate(344 52)"><circle r="20" fill="none" stroke="#b99a5b" stroke-width="1"/><path d="M0 -15 L5 0 L0 15 L-5 0Z" fill="#b99a5b" opacity=".85"/><path d="M0 -15 L5 0 L-5 0Z" fill="#8f7340"/><text y="-26" text-anchor="middle" font-size="11" fill="#8f7340" letter-spacing="1">N</text></g>
+          <text x="52" y="40" font-size="12" letter-spacing="6" fill="#8f7340" opacity=".8">БЕСАҒАШ</text>
+          <rect x="10" y="10" width="380" height="340" fill="none" stroke="#b99a5b" stroke-width="1" opacity=".7"/>
+          <rect x="15" y="15" width="370" height="330" fill="none" stroke="#b99a5b" stroke-width=".6" opacity=".4"/>
+        </svg>
+        <div class="mapcard-info">
+          <p class="mc-name">Hanshaiym Hall</p>
+          <p class="mc-addr">Алматы қ., Бесағаш ауылы,<br>Райымбек батыр көшесі, 145А</p>
+        </div>
+      </div>
+
+      <a class="btn rv" id="map-btn" target="_blank" rel="noopener noreferrer"
+         href="https://2gis.kz/almaty/search/%D0%A5%D0%B0%D0%BD%D1%88%D0%B0%D0%B9%D1%8B%D0%BC%20%D0%91%D0%B5%D1%81%D0%B0%D0%B3%D0%B0%D1%88%20%D0%A0%D0%B0%D0%B9%D1%8B%D0%BC%D0%B1%D0%B5%D0%BA%20%D0%B1%D0%B0%D1%82%D1%8B%D1%80%D0%B0%20145%D0%90">2GIS-тен көру</a>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp sheet alt" id="rsvp">
+    <div class="paper-grain"></div>
+    <div class="wrap">
+      <p class="label rv">Жауап</p>
+      <h2 class="rsvp-h rv">Тойға келесіз бе?</h2>
+      <form class="rsvp-form rv" id="rsvp-form" novalidate>
+        <label class="f-lab" for="rsvp-name">Аты-жөніңіз</label>
+        <input id="rsvp-name" name="name" type="text" autocomplete="name" maxlength="60" placeholder="Аты-жөніңізді жазыңыз">
+        <label class="f-lab f-lab2" for="rsvp-count">Неше адам келеді?</label>
+        <select id="rsvp-count" name="count"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select>
+        <div class="answers">
+          <a class="ans ans-yes" id="rsvp-yes" href="#" target="_blank" rel="noopener noreferrer">Келе аламын</a>
+          <a class="ans ans-no" id="rsvp-no" href="#" target="_blank" rel="noopener noreferrer">Келе алмаймын</a>
+        </div>
+        <p class="rsvp-hint" id="rsvp-hint" role="status">Батырманы басыңыз, WhatsApp жауабыңызбен ашылады. Хабарламаны жіберуді ұмытпаңыз.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final" id="final">
+    <div class="final-photo rv-img"><div class="par"><div class="zoom"><img src="assets/img/p4.jpg" alt="Ернар мен Ақерке" loading="lazy" decoding="async"></div></div></div>
+    <div class="final-shade"></div>
+    <div class="final-content">
+      <p class="final-p rv">Біз үшін бұл күннің<br>ең үлкен қуанышы —</p>
+      <p class="final-p big rv">сіздердің ортамызда болуыңыз.</p>
+      <div class="rule rv"></div>
+      <p class="final-date rv">19.12.2026</p>
+      <p class="final-names rv">Ернар <i>&amp;</i> Ақерке</p>
+    </div>
+  </section>
+</main>
+
+<!-- MUSIC -->
+<div id="music" class="music" hidden>
+  <button id="music-toggle" class="m-btn" type="button" aria-label="Музыканы қосу" aria-pressed="false">
+    <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+    <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
+    <span class="bars" aria-hidden="true"><i></i><i></i><i></i></span>
+  </button>
+  <button id="music-off" class="m-off" type="button" aria-label="Музыканы өшіру" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7z"/></svg>
+  </button>
+</div>
+<audio id="bgm" src="assets/audio/music.mp3" loop preload="none"></audio>
+
+<script src="app.js"></script>
+</body>
+</html>
