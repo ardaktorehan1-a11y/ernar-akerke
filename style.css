@@ -110,7 +110,7 @@ a{color:inherit}
 /* ================= HERO ================= */
 .hero{position:relative;height:100vh;height:100svh;min-height:600px;overflow:hidden;background:var(--night);color:var(--ivory)}
 .hero-photo{position:absolute;inset:0}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:grayscale(1) contrast(1.07) brightness(.97);transform:scale(1.14);transform-origin:50% 40%}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:82% 38%;filter:grayscale(1) contrast(1.07) brightness(.97);transform:scale(1.14);transform-origin:50% 40%}
 .site.ready .hero-photo img{animation:slowzoom 16s cubic-bezier(.2,.6,.2,1) forwards}
 @keyframes slowzoom{to{transform:scale(1.0)}}
 .hero-shade{position:absolute;inset:0;background:
@@ -166,8 +166,8 @@ a{color:inherit}
 .g-full .mask{height:100%}
 .g-full figcaption{position:absolute;left:0;right:0;bottom:22px;text-align:center;mix-blend-mode:difference;color:#fff}
 .g-pair{padding:clamp(80px,14vh,150px) 0 0}
-.g-a{width:74%;margin:0 6% 0 auto}
-.g-a .mask{aspect-ratio:9/16;height:auto;max-height:92svh}
+.g-a{width:80%;margin:0 6% 0 auto}
+.g-a .mask{aspect-ratio:4/5;height:auto}
 .g-a figcaption{text-align:right}
 
 /* ================= VENUE ================= */
