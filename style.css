@@ -225,12 +225,6 @@ a{color:inherit}
   .sheet{padding-left:60px;padding-right:60px}
 }
 
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .envelope,.hint-kk,.scroll-cue span,.bars,.music:not(.touched) .m-btn{animation:none}
-  .site.ready .hero-photo img{animation:none;transform:none}
-  .rv,.r,.rv-img .mask,.rv-img .zoom{transition-duration:.01s!important;transition-delay:0s!important}
-}
 
 /* ================= GALLERY EDGE TEXT ================= */
 .side{position:absolute;top:4%;left:-13%;writing-mode:vertical-rl;transform:rotate(180deg);font-size:13px;letter-spacing:.62em;color:var(--gold-hi);opacity:0;display:flex;align-items:center;gap:18px;transition:opacity 1.6s ease .8s,letter-spacing 2.4s var(--ease) .8s}
@@ -292,11 +286,6 @@ a{color:inherit}
 .mc-name{font-size:clamp(24px,6.4vw,30px);letter-spacing:.14em;padding-left:.14em;text-transform:uppercase;font-weight:400;color:var(--ink)}
 .mc-addr{margin-top:8px;font-style:italic;font-size:clamp(18px,4.8vw,21px);line-height:1.45;color:var(--ink-soft)}
 
-@media (prefers-reduced-motion:reduce){
-  .rings-art circle,.mapcard .m-route{transition-duration:.01s!important;transition-delay:0s!important}
-  .spark,.dust,.m-pulse{animation:none!important}
-  .mapcard .m-pin{animation:none!important;opacity:1}
-}
 
 /* ================= RSVP ================= */
 .rsvp-h{font-weight:300;font-style:italic;font-size:clamp(38px,10vw,60px);line-height:1.1;margin-bottom:clamp(30px,5vh,44px)}
@@ -340,9 +329,13 @@ a{color:inherit}
 .final-photo.in{opacity:1}
 .final-photo .zoom{filter:blur(8px) brightness(.85)}
 .final-photo.in .zoom{filter:blur(0) brightness(1)}
+
+/* Reduce Motion: keep the reveals, drop only large movement (zoom, parallax, loops) */
 @media (prefers-reduced-motion:reduce){
-  .hero-photo{clip-path:none}.hero-photo img{filter:none}.hero-shade{opacity:1}
-  .rv-img .zoom,.final-photo .zoom{filter:none}
-  .rv-img .mask::after{display:none}
-  .final-photo{opacity:1}
+  html{scroll-behavior:auto}
+  .envelope,.scroll-cue span,.dust,.spark,.m-pulse,.music:not(.touched) .m-btn{animation:none}
+  .site.ready .hero-photo img{animation:develop 3s ease-out .2s forwards;transform:none}
+  .r,.rv{transform:none}
+  .rv-img .zoom,.final-photo .zoom{transform:none}
+  .mapcard.in .m-pin{animation:none;opacity:1}
 }

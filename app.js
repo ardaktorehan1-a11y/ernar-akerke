@@ -66,16 +66,16 @@
     env.setAttribute("aria-disabled", "true");
     intro.classList.add("is-open");
 
-    if (reduce) {
-      veil.classList.add("on");
-      later(finish, 700);
-      return;
-    }
     intro.classList.add("s-press");                                   // seal presses
     later(function () { intro.classList.remove("s-press"); intro.classList.add("s-break"); }, 450);
     later(function () { intro.classList.add("s-open"); }, 1050);      // flap opens (1.6 s)
     later(function () { intro.classList.add("s-flapback"); }, 2750);  // flap settles behind the card
     later(function () { intro.classList.add("s-rise"); }, 2850);      // card slides up (1.8 s)
+    if (reduce) {                                                     // no camera zoom, softer hand-off
+      later(function () { veil.classList.add("on"); }, 5000);
+      later(finish, 6100);
+      return;
+    }
     later(zoomToCard, 4900);                                          // camera moves in (2 s)
     later(function () { veil.classList.add("on"); }, 6300);           // ivory dissolve (1 s)
     later(finish, 7400);
