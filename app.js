@@ -8,8 +8,8 @@
   try { if ("scrollRestoration" in history) history.scrollRestoration = "manual"; } catch (e) {}
 
   /* ---------- Countdown (Kazakhstan, UTC+5) ---------- */
-  // 19 December 2026, 19:00 at UTC+5. The explicit offset keeps it correct in any viewer time zone.
-  var TARGET = Date.parse("2026-12-19T19:00:00+05:00");
+  // 19 December 2026, 17:00 at UTC+5. The explicit offset keeps it correct in any viewer time zone.
+  var TARGET = Date.parse("2026-12-19T17:00:00+05:00");
   var cd = { d: $("cd-d"), h: $("cd-h"), m: $("cd-m"), s: $("cd-s"), note: $("cd-note") };
   var lastSec = -1;
 
